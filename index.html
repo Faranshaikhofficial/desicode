@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DesiCode Studio — Digital Dukaans &amp; Startup Websites</title>
+  <meta name="description" content="DesiCode Studio builds fast, mobile-first frontend websites and WhatsApp catalogs for Indian startups and local businesses at pocket-friendly rates." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ======================== NAVBAR ======================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="nav-shell">
+      <a href="#home" class="brand-mark" aria-label="DesiCode Studio Home">
+        <span>desicode<sup>®</sup></span>
+      </a>
+
+      <nav class="nav-pill" aria-label="Primary Navigation">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="nav-cta">
+          <span>Start Project</span>
+          <span class="nav-cta-dot" aria-hidden="true"></span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="mobile-drawer-top">
+      <span class="brand-mark">desicode<sup>®</sup></span>
+      <button class="drawer-close" id="drawerClose" type="button" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+    <nav class="mobile-drawer-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="mobile-drawer-foot">
+      <a href="mailto:contact.desicode@gmail.com">contact.desicode@gmail.com</a>
+      <a href="tel:+919137297188">+91 91372 97188</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ======================== HERO ======================== -->
+    <section class="hero" id="home" aria-label="Hero">
+      <div class="hero-smoke-wrap" aria-hidden="true">
+        <img src="assets/hero-smoke.jpg" alt="" class="hero-smoke-img" id="heroSmokeImg" />
+        <div class="hero-smoke-vignette"></div>
+      </div>
+
+      <div class="hero-inner container">
+        <div class="hero-center">
+          <p class="eyebrow eyebrow--dark">
+            <svg class="spark" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true">
+              <path d="M6 0L7.35 4.65L12 6L7.35 7.35L6 12L4.65 7.35L0 6L4.65 4.65L6 0Z" fill="currentColor"/>
+            </svg>
+            <span>Building Digital Dukaans · Mandi Se Mobile Tak</span>
+          </p>
+          <h1 class="hero-wordmark">desicode<sup>®</sup> studio</h1>
+        </div>
+
+        <div class="hero-bottom">
+          <div class="hero-copy-col">
+            <p class="hero-desc">
+              We build fast, mobile-first websites &amp; WhatsApp catalogs for Indian startups and local shops at pocket-friendly rates.
+            </p>
+            <div class="hero-btn-row">
+              <a href="#work" class="btn-pill btn-pill--ghost-dark">
+                <span>Explore Projects</span>
+                <span class="btn-dot" aria-hidden="true"></span>
+              </a>
+              <a href="#contact" class="btn-pill btn-pill--white">
+                <span>Book a Call</span>
+                <span class="btn-arrow-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17L17 7M9 7h8v8"/>
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-preview-col" aria-label="Featured work previews">
+            <div class="hero-mini-grid">
+              <button class="hero-mini-card" type="button" data-open-case="chai" aria-label="Open Royal Chai Café case study">
+                <img src="assets/hero-code-eye.jpg" alt="Close-up reflection of clean frontend craft on glasses" />
+                <span class="hero-mini-caption">Fast Code</span>
+              </button>
+              <button class="hero-mini-card" type="button" data-open-case="gym" aria-label="Open FitIndia Gym case study">
+                <img src="assets/hero-dev-studio.jpg" alt="Indian developer designing at monitor in dark studio" />
+                <span class="hero-mini-caption">Mobile-First</span>
+              </button>
+            </div>
+            <div class="hero-scrub" aria-hidden="true">
+              <span class="hero-scrub-num" id="scrubStart">01</span>
+              <div class="hero-scrub-track">
+                <div class="hero-scrub-fill" id="scrubFill"></div>
+              </div>
+              <span class="hero-scrub-num">03</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== ABOUT ======================== -->
+    <section class="section-light about-section" id="about" aria-label="About DesiCode Studio">
+      <div class="arch-grid">
+        <span class="crosshair crosshair--tl" aria-hidden="true"></span>
+        <span class="crosshair crosshair--tr" aria-hidden="true"></span>
+        <span class="crosshair crosshair--bl" aria-hidden="true"></span>
+        <span class="crosshair crosshair--br" aria-hidden="true"></span>
+
+        <div class="about-layout">
+          <div class="about-side">
+            <p class="eyebrow eyebrow--light">
+              <svg class="spark" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true">
+                <path d="M6 0L7.35 4.65L12 6L7.35 7.35L6 12L4.65 7.35L0 6L4.65 4.65L6 0Z" fill="currentColor"/>
+              </svg>
+              <span>About DesiCode</span>
+            </p>
+          </div>
+
+          <div class="about-main">
+            <h2 class="about-statement reveal" data-reveal>
+              Built for ambitious Indian startups and local dukaans, combining design, speed, and mobile-first code to turn everyday shops into lasting digital brands since 2021.
+            </h2>
+
+            <div class="about-cta-wrap reveal" data-reveal>
+              <a href="#contact" class="btn-solid-black">Let’s Talk</a>
+            </div>
+
+            <div class="about-cards reveal" data-reveal>
+              <article class="chamfer-card about-quote-card">
+                <div class="star-row" aria-label="5 out of 5 rating">
+                  <svg viewBox="0 0 20 20" width="14" height="14" fill="currentColor"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+                  <svg viewBox="0 0 20 20" width="14" height="14" fill="currentColor"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+                  <svg viewBox="0 0 20 20" width="14" height="14" fill="currentColor"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+                  <svg viewBox="0 0 20 20" width="14" height="14" fill="currentColor"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+                  <svg viewBox="0 0 20 20" width="14" height="14" fill="currentColor"><path d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L10 14.77l-5.2 2.74.99-5.79-4.21-4.1 5.82-.85L10 1.5z"/></svg>
+                </div>
+                <p class="about-quote-text">
+                  “Every site ships mobile-first with &lt;1.5s load speeds, clean WhatsApp ordering, and SEO built in — without agency pricing.”
+                </p>
+                <div class="about-person">
+                  <img src="assets/testimonial-avatar.jpg" alt="Local business partner portrait" class="person-avatar" />
+                  <div>
+                    <div class="person-name">Client Feedback</div>
+                    <div class="person-role">Retail &amp; Startup Partners</div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="chamfer-card about-stat-card">
+                <div class="about-stat-top">
+                  <div class="about-stat-copy">
+                    <span class="about-stat-num" data-count="50" data-suffix="+">50+</span>
+                    <span class="about-stat-label">Happy Clients</span>
+                  </div>
+                  <img src="assets/client-portrait.jpg" alt="DesiCode Studio founder portrait" class="about-stat-portrait" />
+                </div>
+                <div class="about-person about-person--flush">
+                  <div>
+                    <div class="person-name">DesiCode Studio</div>
+                    <div class="person-role">Empowering Bharat Digitally · Est. 2021</div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== WORK (STACKING CARDS) ======================== -->
+    <section class="section-light work-section" id="work" aria-label="Selected Work">
+      <div class="container">
+        <div class="section-heading-center">
+          <p class="eyebrow eyebrow--light">
+            <svg class="spark" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true">
+              <path d="M6 0L7.35 4.65L12 6L7.35 7.35L6 12L4.65 7.35L0 6L4.65 4.65L6 0Z" fill="currentColor"/>
+            </svg>
+            <span>Work</span>
+          </p>
+          <h2 class="display-heading scroll-lit" data-scroll-lit>
+            Build, Launch, and<br />Scale with Confidence
+          </h2>
+        </div>
+
+        <div class="work-stack" id="workStack">
+          <!-- Card 01 -->
+          <article class="work-card" data-case="chai" tabindex="0" role="button" aria-label="Inspect Royal Chai Café case study">
+            <img src="assets/work-chai.jpg" alt="Hot masala chai pouring into a clay kulhad with warm steam" class="work-card-bg" />
+            <div class="work-card-scrim"></div>
+            <div class="work-card-index">01</div>
+            <div class="work-card-body">
+              <h3 class="work-card-title">Royal Chai Café</h3>
+              <p class="work-card-desc">
+                Modern, minimalist menu and booking landing page with warm amber tones, smooth animations, and instant WhatsApp reservation flow.
+              </p>
+              <span class="work-card-cta">
+                <span>View Case Study</span>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+              </span>
+            </div>
+          </article>
+
+          <!-- Card 02 -->
+          <article class="work-card" data-case="gym" tabindex="0" role="button" aria-label="Inspect FitIndia Gym & Studio case study">
+            <img src="assets/work-gym.jpg" alt="Kinetic athlete running in dark technical gear across concrete studio" class="work-card-bg" />
+            <div class="work-card-scrim"></div>
+            <div class="work-card-index">02</div>
+            <div class="work-card-body">
+              <h3 class="work-card-title">FitIndia Gym &amp; Studio</h3>
+              <p class="work-card-desc">
+                Bold, energetic fitness UI with live class schedules, membership tiers, BMI calculator, and high-converting lead capture forms.
+              </p>
+              <span class="work-card-cta">
+                <span>View Case Study</span>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+              </span>
+            </div>
+          </article>
+
+          <!-- Card 03 -->
+          <article class="work-card" data-case="bazaar" tabindex="0" role="button" aria-label="Inspect Aapka Bazaar Groceries case study">
+            <img src="assets/work-bazaar.jpg" alt="Fresh Indian produce arranged in a canvas market tote on sage backdrop" class="work-card-bg" />
+            <div class="work-card-scrim"></div>
+            <div class="work-card-index">03</div>
+            <div class="work-card-body">
+              <h3 class="work-card-title">Aapka Bazaar Groceries</h3>
+              <p class="work-card-desc">
+                Super-fast web catalog with clean inventory view, category filters, WhatsApp ordering, and stock indicators for neighborhood grocers.
+              </p>
+              <span class="work-card-cta">
+                <span>View Case Study</span>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+              </span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== SERVICES (DARK ACCORDION) ======================== -->
+    <section class="section-dark services-section" id="services" aria-label="Services">
+      <div class="container">
+        <div class="section-heading-center">
+          <p class="eyebrow eyebrow--dark">
+            <svg class="spark" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true">
+              <path d="M6 0L7.35 4.65L12 6L7.35 7.35L6 12L4.65 7.35L0 6L4.65 4.65L6 0Z" fill="currentColor"/>
+            </svg>
+            <span>Services</span>
+          </p>
+          <h2 class="display-heading display-heading--white scroll-lit" data-scroll-lit>
+            Crafted with purpose.<br />Built for lasting impact.
+          </h2>
+        </div>
+
+        <div class="services-list" id="servicesList">
+          <!-- 01 -->
+          <div class="service-item is-open">
+            <button class="service-trigger" type="button" aria-expanded="true">
+              <span class="service-num">01.</span>
+              <span class="service-head">
+                <span class="service-name">Dukaan Digital Setup</span>
+                <span class="service-tags">
+                  <span>Retail</span>
+                  <span>Grocery</span>
+                  <span>Catalogue</span>
+                </span>
+              </span>
+              <span class="service-icon" aria-hidden="true"></span>
+            </button>
+            <div class="service-panel">
+              <div class="service-panel-inner">
+                <div class="service-media">
+                  <img src="assets/service-hardware.jpg" alt="Sleek dark minimalist smartphone and laptop hardware" />
+                </div>
+                <div class="service-detail">
+                  <p>Transform your physical retail shop, kirana, or local store into a fast, catalogue-style online presence with Google Maps and 3G/4G-ready speed.</p>
+                  <a href="#contact" class="btn-pill btn-pill--white">
+                    <span>Start Project</span>
+                    <span class="btn-arrow-circle" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                    </span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 02 -->
+          <div class="service-item">
+            <button class="service-trigger" type="button" aria-expanded="false">
+              <span class="service-num">02.</span>
+              <span class="service-head">
+                <span class="service-name">Startup Launchpads</span>
+                <span class="service-tags">
+                  <span>SaaS</span>
+                  <span>Landing Page</span>
+                  <span>Startup</span>
+                </span>
+              </span>
+              <span class="service-icon" aria-hidden="true"></span>
+            </button>
+            <div class="service-panel">
+              <div class="service-panel-inner">
+                <div class="service-media">
+                  <img src="assets/hero-dev-studio.jpg" alt="Startup landing page design crafted in studio" />
+                </div>
+                <div class="service-detail">
+                  <p>Sleek, conversion-focused frontend landing pages with animated modern UI components, A/B-ready structure, and analytics from day one.</p>
+                  <a href="#contact" class="btn-pill btn-pill--white">
+                    <span>Start Project</span>
+                    <span class="btn-arrow-circle" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                    </span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 03 -->
+          <div class="service-item">
+            <button class="service-trigger" type="button" aria-expanded="false">
+              <span class="service-num">03.</span>
+              <span class="service-head">
+                <span class="service-name">WhatsApp Catalogs</span>
+                <span class="service-tags">
+                  <span>WhatsApp</span>
+                  <span>E-Commerce</span>
+                  <span>Catalog</span>
+                </span>
+              </span>
+              <span class="service-icon" aria-hidden="true"></span>
+            </button>
+            <div class="service-panel">
+              <div class="service-panel-inner">
+                <div class="service-media">
+                  <img src="assets/work-bazaar.jpg" alt="Product catalog display for neighborhood businesses" />
+                </div>
+                <div class="service-detail">
+                  <p>Turn WhatsApp Business into a complete sales channel with clean product grids, category filtering, search, and one-click order links.</p>
+                  <a href="#contact" class="btn-pill btn-pill--white">
+                    <span>Start Project</span>
+                    <span class="btn-arrow-circle" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                    </span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 04 -->
+          <div class="service-item">
+            <button class="service-trigger" type="button" aria-expanded="false">
+              <span class="service-num">04.</span>
+              <span class="service-head">
+                <span class="service-name">Custom UI/UX &amp; React Builds</span>
+                <span class="service-tags">
+                  <span>React</span>
+                  <span>Next.js</span>
+                  <span>Mobile-First</span>
+                </span>
+              </span>
+              <span class="service-icon" aria-hidden="true"></span>
+            </button>
+            <div class="service-panel">
+              <div class="service-panel-inner">
+                <div class="service-media">
+                  <img src="assets/hero-code-eye.jpg" alt="Custom frontend engineering with React and Next.js" />
+                </div>
+                <div class="service-detail">
+                  <p>Scalable custom interfaces, admin dashboards, API integrations, and multi-language Hindi &amp; English experiences tailored for Indian users.</p>
+                  <a href="#contact" class="btn-pill btn-pill--white">
+                    <span>Start Project</span>
+                    <span class="btn-arrow-circle" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                    </span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 05 -->
+          <div class="service-item">
+            <button class="service-trigger" type="button" aria-expanded="false">
+              <span class="service-num">05.</span>
+              <span class="service-head">
+                <span class="service-name">SEO &amp; Performance</span>
+                <span class="service-tags">
+                  <span>SEO</span>
+                  <span>Analytics</span>
+                  <span>Speed</span>
+                </span>
+              </span>
+              <span class="service-icon" aria-hidden="true"></span>
+            </button>
+            <div class="service-panel">
+              <div class="service-panel-inner">
+                <div class="service-media">
+                  <img src="assets/metric-silhouette.jpg" alt="High-speed SEO and Core Web Vitals optimization" />
+                </div>
+                <div class="service-detail">
+                  <p>Drive organic growth with sub-1.5s load speeds, technical SEO audits, Google Analytics setup, and Core Web Vitals tuning.</p>
+                  <a href="#contact" class="btn-pill btn-pill--white">
+                    <span>Start Project</span>
+                    <span class="btn-arrow-circle" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                    </span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== PROCESS (4 CHAMFERED CARDS) ======================== -->
+    <section class="section-light process-section" id="process" aria-label="Our Process">
+      <div class="process-watermark" aria-hidden="true">DESICODE</div>
+      <div class="container">
+        <div class="process-top">
+          <div>
+            <p class="eyebrow eyebrow--light">
+              <svg class="spark" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true">
+                <path d="M6 0L7.35 4.65L12 6L7.35 7.35L6 12L4.65 7.35L0 6L4.65 4.65L6 0Z" fill="currentColor"/>
+              </svg>
+              <span>Process</span>
+            </p>
+            <h2 class="display-heading display-heading--left reveal" data-reveal>
+              Creating digital experiences that help Bharat’s brands grow, connect, and stand apart.
+            </h2>
+          </div>
+
+          <a href="#contact" class="btn-pill btn-pill--black process-cta">
+            <span>Contact Us</span>
+            <span class="btn-arrow-circle btn-arrow-circle--light" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+            </span>
+          </a>
+        </div>
+
+        <div class="process-grid" id="processGrid">
+          <article class="process-card" tabindex="0">
+            <div class="process-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+              </svg>
+            </div>
+            <div>
+              <h3>01 — Discover</h3>
+              <p>Understanding your shop, local audience, and goals before every design decision.</p>
+            </div>
+          </article>
+
+          <article class="process-card is-active" tabindex="0">
+            <div class="process-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/>
+                <circle cx="12" cy="12" r="5"/>
+                <circle cx="12" cy="12" r="1.5"/>
+              </svg>
+            </div>
+            <div>
+              <h3>02 — Design</h3>
+              <p>Crafting clean mobile-first layouts that balance beauty, clarity, and speed.</p>
+            </div>
+          </article>
+
+          <article class="process-card" tabindex="0">
+            <div class="process-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                <path d="M2 17l10 5 10-5"/>
+                <path d="M2 12l10 5 10-5"/>
+              </svg>
+            </div>
+            <div>
+              <h3>03 — Develop</h3>
+              <p>Building fast HTML, CSS, JavaScript, and React sites tuned for 3G and 4G networks.</p>
+            </div>
+          </article>
+
+          <article class="process-card" tabindex="0">
+            <div class="process-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 18v-6a9 9 0 0118 0v6"/>
+                <path d="M21 19a2 2 0 01-2 2h-1a2 2 0 01-2-2v-3a2 2 0 012-2h3zM3 19a2 2 0 002 2h1a2 2 0 002-2v-3a2 2 0 00-2-2H3z"/>
+              </svg>
+            </div>
+            <div>
+              <h3>04 — Launch</h3>
+              <p>Shipping in 7–10 days with SEO, WhatsApp ordering, and ongoing free support.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== WHY CHOOSE US ======================== -->
+    <section class="section-light why-section" id="why" aria-label="Why Choose DesiCode Studio">
+      <div class="container">
+        <div class="section-heading-center">
+          <p class="eyebrow eyebrow--light">
+            <svg class="spark" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true">
+              <path d="M6 0L7.35 4.65L12 6L7.35 7.35L6 12L4.65 7.35L0 6L4.65 4.65L6 0Z" fill="currentColor"/>
+            </svg>
+            <span>Why Choose Us</span>
+          </p>
+          <h2 class="display-heading reveal" data-reveal>
+            A trusted partner for<br />ambitious brands.
+          </h2>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-photo-wrap reveal" data-reveal>
+            <img src="assets/studio-collab.jpg" alt="Two Indian designers collaborating over a laptop in sunlit studio" />
+          </div>
+
+          <div class="why-content reveal" data-reveal>
+            <h3 class="why-lead">
+              We combine clean design and high-performance code to help Indian businesses launch faster, load in under 1.5s, and win mobile customers.
+            </h3>
+
+            <div class="why-trust-row">
+              <div class="why-trust-label">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/>
+                </svg>
+                <div>
+                  <strong>Built for Bharat</strong>
+                  <span>50+ Local Businesses Served</span>
+                </div>
+              </div>
+              <div class="avatar-stack" aria-hidden="true">
+                <img src="assets/testimonial-avatar.jpg" alt="" />
+                <img src="assets/client-portrait.jpg" alt="" />
+                <img src="assets/hero-dev-studio.jpg" alt="" />
+                <span class="avatar-count">50+</span>
+              </div>
+            </div>
+
+            <div class="why-bento">
+              <div class="why-stack-card">
+                <div>
+                  <h4>Modern, Lean Stack</h4>
+                  <p>Built cleanly for fast 4G/3G loading, zero bloat, and easy updates.</p>
+                  <div class="stack-chips">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                    <span>React</span>
+                    <span>Next.js</span>
+                    <span>WhatsApp</span>
+                  </div>
+                </div>
+                <a href="#contact" class="btn-pill btn-pill--black btn-full">
+                  <span>Start Project</span>
+                  <span class="btn-arrow-circle btn-arrow-circle--light" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                  </span>
+                </a>
+              </div>
+
+              <button class="why-metric-card" type="button" id="metricSwitcher" aria-label="Cycle studio audit metrics">
+                <img src="assets/metric-silhouette.jpg" alt="" class="why-metric-bg" />
+                <div class="why-metric-scrim"></div>
+                <div class="why-metric-top">
+                  <span id="metricTitle">PageSpeed Audit</span>
+                  <span id="metricIndex">01/03</span>
+                </div>
+                <div class="why-metric-bottom">
+                  <div class="why-metric-value" id="metricValue">97%</div>
+                  <p id="metricDesc">Average performance score targeting sub-1.5s mobile load times.</p>
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== PRICING ======================== -->
+    <section class="section-light pricing-section" id="pricing" aria-label="Pricing Plans">
+      <div class="container">
+        <div class="section-heading-center">
+          <p class="eyebrow eyebrow--light">
+            <svg class="spark" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true">
+              <path d="M6 0L7.35 4.65L12 6L7.35 7.35L6 12L4.65 7.35L0 6L4.65 4.65L6 0Z" fill="currentColor"/>
+            </svg>
+            <span>Pricing</span>
+          </p>
+          <h2 class="display-heading scroll-lit" data-scroll-lit>
+            Flexible plans for<br />growing businesses.
+          </h2>
+        </div>
+
+        <div class="pricing-pair">
+          <!-- Shuruat Plan (Light) -->
+          <article class="plan-card plan-card--light reveal" data-reveal>
+            <div class="plan-badge">
+              <span class="plan-badge-dot" aria-hidden="true"></span>
+              <span>Shuruat · Starter Plan</span>
+            </div>
+            <h3 class="plan-title">Starter<br /><strong>Website</strong></h3>
+            <p class="plan-summary">Best for small shops &amp; first-time digital presence with 7-day delivery.</p>
+
+            <div class="plan-price-pill plan-price-pill--dark">
+              <span class="pill-prefix">From</span>
+              <span class="pill-amount">₹4,999</span>
+              <span class="pill-unit">/ Project</span>
+            </div>
+
+            <ul class="plan-features">
+              <li>3-Page Professional Mobile-Responsive Website</li>
+              <li>WhatsApp Contact Button &amp; Google Maps</li>
+              <li>Basic SEO Setup &amp; 1 Month Free Support</li>
+            </ul>
+
+            <div class="plan-foot">
+              <span class="plan-meta">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+                <span>7-Day Delivery</span>
+              </span>
+              <button class="plan-arrow-btn" type="button" data-plan="Shuruat Plan" data-price="₹4,999" aria-label="Select Shuruat Plan at ₹4,999">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Vyapaar Pro Plan (Dark Featured) -->
+          <article class="plan-card plan-card--dark reveal" data-reveal>
+            <div class="plan-badge plan-badge--dark">
+              <span class="plan-badge-dot" aria-hidden="true"></span>
+              <span>Vyapaar Pro · Most Popular</span>
+            </div>
+            <h3 class="plan-title">Business<br /><strong>Package</strong></h3>
+            <p class="plan-summary">Complete frontend &amp; WhatsApp catalog solution for growing Indian brands.</p>
+
+            <div class="plan-price-pill plan-price-pill--light">
+              <span class="pill-prefix">From</span>
+              <span class="pill-amount">₹9,999</span>
+              <span class="pill-unit">/ Project</span>
+            </div>
+
+            <ul class="plan-features">
+              <li>6-Page Dynamic Site with Custom UI/UX</li>
+              <li>Product Catalogue &amp; WhatsApp Integration</li>
+              <li>Full SEO, Analytics &amp; 3 Months Support</li>
+            </ul>
+
+            <div class="plan-foot">
+              <span class="plan-meta">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+                <span>10-Day Delivery</span>
+              </span>
+              <button class="plan-arrow-btn plan-arrow-btn--light" type="button" data-plan="Vyapaar Pro Plan" data-price="₹9,999" aria-label="Select Vyapaar Pro Plan at ₹9,999">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Udyam Scale Enterprise Row -->
+        <article class="plan-card-wide reveal" data-reveal>
+          <div class="plan-wide-left">
+            <div class="plan-badge">
+              <span class="plan-badge-dot" aria-hidden="true"></span>
+              <span>Udyam Scale · Enterprise</span>
+            </div>
+            <h3>Custom Full-Scale Build</h3>
+            <p>Unlimited pages, React / Next.js architecture, custom admin dashboards, API &amp; payment gateway integration, multi-language support, and 6 months priority support.</p>
+          </div>
+          <div class="plan-wide-right">
+            <div class="plan-wide-price">
+              <strong>Custom</strong>
+              <span>Dedicated Manager</span>
+            </div>
+            <button class="btn-pill btn-pill--black" type="button" data-plan="Udyam Scale Plan" data-price="Custom Pricing">
+              <span>Get Custom Quote</span>
+              <span class="btn-arrow-circle btn-arrow-circle--light" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+              </span>
+            </button>
+          </div>
+        </article>
+
+        <p class="pricing-trust">Secure payments · NDA protected · Made with pride in India</p>
+      </div>
+    </section>
+
+    <!-- ======================== FAQ (DARK SPLIT) ======================== -->
+    <section class="section-dark faq-section" id="faq" aria-label="Frequently Asked Questions">
+      <div class="container">
+        <div class="section-heading-center">
+          <p class="eyebrow eyebrow--dark">
+            <svg class="spark" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true">
+              <path d="M6 0L7.35 4.65L12 6L7.35 7.35L6 12L4.65 7.35L0 6L4.65 4.65L6 0Z" fill="currentColor"/>
+            </svg>
+            <span>FAQ</span>
+          </p>
+          <h2 class="display-heading display-heading--white scroll-lit" data-scroll-lit>
+            Frequently asked<br />questions.
+          </h2>
+        </div>
+
+        <div class="faq-grid">
+          <div class="faq-list" id="faqList">
+            <div class="faq-item is-open">
+              <button class="faq-trigger" type="button" aria-expanded="true">
+                <span>How long does a typical project take?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  <p>Starter (Shuruat) websites deliver in 7 days, Business (Vyapaar Pro) sites deliver in 10 days, and custom enterprise builds follow an agreed milestone schedule.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false">
+                <span>Do you provide ongoing support after launch?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  <p>Yes — every plan includes free support: 1 month with Shuruat, 3 months with Vyapaar Pro, and 6 months priority support with Udyam Scale.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false">
+                <span>Can you redesign an existing website?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  <p>Absolutely. We can rebuild your current site into a faster, mobile-first layout tuned for under 1.5s load speed on Indian 4G and 3G connections while preserving your real content.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false">
+                <span>How does WhatsApp catalog ordering work?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  <p>Customers browse your products cleanly by category on mobile and tap a single button to send their pre-filled order directly to your WhatsApp Business number.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false">
+                <span>Do you support Hindi and English content?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  <p>Yes — we communicate and build smoothly in both English and Hindi, and Udyam Scale includes full multi-language website setup.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-photo-wrap reveal" data-reveal>
+            <img src="assets/faq-team.jpg" alt="DesiCode Studio design and engineering team reviewing desktop layouts" />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== MARQUEE + FOOTER ======================== -->
+  <footer class="site-footer" id="contact" aria-label="Contact and Footer">
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span>desicode<sup>®</sup> <em>studio</em></span>
+        <span>desicode<sup>®</sup> <em>studio</em></span>
+        <span>desicode<sup>®</sup> <em>studio</em></span>
+        <span>desicode<sup>®</sup> <em>studio</em></span>
+        <span>desicode<sup>®</sup> <em>studio</em></span>
+        <span>desicode<sup>®</sup> <em>studio</em></span>
+      </div>
+    </div>
+
+    <div class="container footer-main">
+      <div class="footer-left">
+        <div class="footer-thumb">
+          <img src="assets/footer-team.jpg" alt="DesiCode Studio team collaborating around a bright studio table" />
+        </div>
+        <div class="footer-contact-row">
+          <p class="eyebrow eyebrow--light">
+            <svg class="spark" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true">
+              <path d="M6 0L7.35 4.65L12 6L7.35 7.35L6 12L4.65 7.35L0 6L4.65 4.65L6 0Z" fill="currentColor"/>
+            </svg>
+            <span>Let’s build together</span>
+          </p>
+          <a href="mailto:contact.desicode@gmail.com?subject=General%20Inquiry%20-%20DesiCode%20Studio" class="footer-email">contact.desicode@gmail.com</a>
+        </div>
+        <div class="footer-meta-lines">
+          <a href="tel:+919137297188">+91 91372 97188</a>
+          <span>Mon–Sat: 10:00 AM – 7:00 PM IST</span>
+        </div>
+      </div>
+
+      <div class="footer-links-grid">
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#home" class="is-accent">Home</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#process">Process</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Social media</h4>
+          <ul class="social-strong">
+            <li><a href="https://wa.me/919137297188" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+            <li><a href="https://www.instagram.com/desicode.studio?utm_source=ig_web_button_share_sheet&amp;evlk=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://www.linkedin.com/in/faran-shaikh-566317339/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://github.com/faranshaikhofficial" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-legal">
+      <p>© 2024–2026 DesiCode Studio. All Rights Reserved.</p>
+      <div class="footer-legal-links">
+        <a href="privacy-policy.html#terms">Terms &amp; Conditions</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </div>
+    </div>
+
+    <div class="footer-giant-wordmark" aria-hidden="true">DesiCode<sup>®</sup> Studio</div>
+  </footer>
+
+  <!-- ======================== CASE STUDY SPLIT DRAWER ======================== -->
+  <div class="case-modal" id="caseModal" role="dialog" aria-modal="true" aria-labelledby="caseTitle" aria-hidden="true">
+    <div class="case-shell">
+      <div class="case-left">
+        <div class="case-left-inner">
+          <h2 class="case-title" id="caseTitle">[01 Royal Chai Café]</h2>
+          <p class="case-desc" id="caseDesc"></p>
+
+          <dl class="case-specs" id="caseSpecs"></dl>
+
+          <div class="case-actions">
+            <a href="#contact" class="btn-case-accent" id="caseCta">Start Similar Project</a>
+            <button type="button" class="btn-case-close" id="caseClose">View All Work</button>
+          </div>
+        </div>
+      </div>
+      <div class="case-right" id="caseGallery"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span class="toast-dot" aria-hidden="true"></span>
+    <span id="toastMessage">Opening your email client…</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+# Secrets & local notes (never commit!)
+Desicode@1studio.txt
+.env
+.env.*
+*.key
+
+# Large local reference media & build archives
+*.mp4
+*.mov
+*.zip
+
+# Editor settings
+.vscode/
+.DS_Store
+Thumbs.db
