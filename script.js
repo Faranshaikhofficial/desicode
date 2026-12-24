@@ -3,8 +3,36 @@
 
   /* ---------------- CASE STUDY DATA (real DesiCode Studio projects) ---------------- */
   const CASES = {
+    ganith: {
+      title: '[01 GANITH 2026]',
+      liveUrl: 'https://ganith2k26.antideploy.app/#hero',
+      desc: 'Our very first live client project: the official event website for GANITH 2026 — The Elementals: The Cosmic Synthesis, organized by the Mathematics and Statistics Association (MSA), Pillai College of Arts, Commerce & Science (PCACS), New Panvel.',
+      specs: [
+        { label: '[Client]', value: 'MSA, PCACS (New Panvel)' },
+        { label: '[Type]', value: 'College Fest / Event Website' },
+        { label: '[Dates]', value: 'Dec 17–18, 2026 (2 Days)' },
+        { label: '[Highlights]', value: 'Three.js 3D WebGL, 8 Grand Events, 5 Elementals' }
+      ],
+      gallery: [
+        {
+          type: 'img',
+          src: 'assets/work-ganith2k26.png',
+          alt: 'GANITH 2026 desktop hero showcasing Three.js cosmic synthesis'
+        },
+        {
+          type: 'card',
+          heading: 'Interactive 3D Cosmic Synthesis',
+          text: 'Built around five elemental forces — Akash, Vayu, Agni, Jal, and Prithvi — pairing a Three.js WebGL backdrop with the 2-day festival schedule, 8 grand events, venue guide, FAQ, and contact flow.'
+        },
+        {
+          type: 'img',
+          src: 'assets/work-ganith2k26-mobile.png',
+          alt: 'GANITH 2026 mobile preview'
+        }
+      ]
+    },
     chai: {
-      title: '[01 Royal Chai Café]',
+      title: '[02 Royal Chai Café]',
       desc: 'A warm, minimalist digital menu and table-booking landing page crafted for a local café, combining amber editorial aesthetics with fast mobile browsing and one-click WhatsApp reservations.',
       specs: [
         { label: '[Category]', value: 'Cafe & Restaurant' },
@@ -31,7 +59,7 @@
       ]
     },
     gym: {
-      title: '[02 FitIndia Gym]',
+      title: '[03 FitIndia Gym]',
       desc: 'An energetic, high-contrast fitness showcase featuring live class schedules, transparent membership tiers, an interactive BMI calculator, and high-converting lead capture forms.',
       specs: [
         { label: '[Category]', value: 'Fitness & Wellness' },
@@ -58,7 +86,7 @@
       ]
     },
     bazaar: {
-      title: '[03 Aapka Bazaar]',
+      title: '[04 Aapka Bazaar]',
       desc: 'A super-fast neighborhood grocery catalog built for everyday shoppers, pairing clean category filtering and real-time stock indicators with seamless WhatsApp ordering.',
       specs: [
         { label: '[Category]', value: 'Grocery & Retail' },
@@ -318,6 +346,18 @@
       }
       return `<div class="case-highlight-card"><h3>${item.heading}</h3><p>${item.text}</p></div>`;
     }).join('');
+
+    if (data.liveUrl) {
+      caseCta.textContent = 'Visit Live Website ↗';
+      caseCta.setAttribute('href', data.liveUrl);
+      caseCta.setAttribute('target', '_blank');
+      caseCta.setAttribute('rel', 'noopener noreferrer');
+    } else {
+      caseCta.textContent = 'Start Similar Project';
+      caseCta.setAttribute('href', '#contact');
+      caseCta.removeAttribute('target');
+      caseCta.removeAttribute('rel');
+    }
 
     caseModal.scrollTop = 0;
     caseModal.classList.add('is-open');
